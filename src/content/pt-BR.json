@@ -229,7 +229,7 @@
         "featured": true,
         "summary": "Controle de acesso de pedestres e veículos para condomínios por convites temporários de uso único. Multicondomínio, RBAC por papel (provedor, síndico, morador, portaria), OIDC com PKCE, MFA, outbox e auditoria imutável.",
         "stack": ["TypeScript", "Fastify", "React", "PostgreSQL"],
-        "links": [{ "label": "GitHub", "url": "https://github.com/Teagar/egogero" }]
+        "links": []
       },
       {
         "slug": "vitrines",

@@ -224,6 +224,17 @@ test('client case: anonymous, featured and in development, right after Gartrol, 
   }
 });
 
+test('private repositories get no GitHub link (Egogero shows private code)', async () => {
+  for (const [file, label] of [['index.html', 'Código privado'], ['en/index.html', 'Private code']]) {
+    const html = await read(file);
+    assert.ok(!html.includes('github.com/Teagar/egogero'), `${file} links the private Egogero repo`);
+    const start = html.indexOf('id="work-egogero"');
+    const card = html.slice(start, html.indexOf('<li class="card', start));
+    assert.ok(start > 0 && card.includes(label), `${file} Egogero card says ${label}`);
+  }
+  assert.ok(!(await read('llms.txt')).includes('github.com/Teagar/egogero'));
+});
+
 test('no client, partner or processor names leak into the built pages', async () => {
   for (const file of ['index.html', 'en/index.html']) {
     const html = await read(file);
