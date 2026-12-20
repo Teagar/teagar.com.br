@@ -333,3 +333,5 @@ Ao clicar na bandeira, o script guarda em `sessionStorage` a seção visível (p
 Itens com `award` mostram, logo abaixo do nome, uma faixa em mono sobre `--ember` com texto `--on-ember` (o mesmo destaque da palavra "chá"), para ler como distinção e não como status. Quando os destaques ficam em número par depois do card grande, o último card médio, sozinho na linha, ocupa a largura toda. Ícone `sesilita`: prancheta com cruz e linhas de planilha, 24×24, paleta da lua.
 
 Ícone `payments`: cartão com tarja escura e chip, e um selo redondo com visto sobreposto no canto inferior direito, 24×24, paleta da lua.
+
+Ícone `prospectus`: balão de conversa com duas linhas de texto e uma lupa sobre o canto inferior direito, 24×24, paleta da lua. Na página da Teagar Company, os quatro produtos próprios ficam em grade 2×2 acima de 700 px.
