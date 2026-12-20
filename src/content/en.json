@@ -229,7 +229,7 @@
         "featured": true,
         "summary": "Pedestrian and vehicle access control for residential buildings through single-use, time-boxed invitations. Multi-tenant, role-based access (provider, manager, resident, front desk), OIDC with PKCE, MFA, outbox and immutable audit log.",
         "stack": ["TypeScript", "Fastify", "React", "PostgreSQL"],
-        "links": [{ "label": "GitHub", "url": "https://github.com/Teagar/egogero" }]
+        "links": []
       },
       {
         "slug": "vitrines",
