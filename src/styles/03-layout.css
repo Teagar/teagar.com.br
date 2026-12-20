@@ -444,6 +444,8 @@ html[data-theme="dark"] .range-chart{--rc-before:#9E3C07;--rc-after:#F0600A}
 .co-code{display:inline-block;margin-bottom:14px;font-family:var(--mono);font-size:.75rem;font-weight:600;letter-spacing:.06em;color:var(--ember-text)}
 .co-svcs + .hero-cta,.co-principles + .hero-cta{margin-top:clamp(32px,4vw,56px)}
 .co-products{margin-top:0}
+/* four in-house products close in a 2x2 grid instead of 3 + 1 */
+@media (min-width:701px){.co-products{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .co-principles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,3vw,40px) var(--gutter);list-style:none;padding:0}
 .co-principles li{padding-top:20px;border-top:2px solid var(--ember)}
 .co-n{display:block;margin-bottom:12px;font-family:var(--mono);font-size:.8125rem;font-weight:600;color:var(--muted)}

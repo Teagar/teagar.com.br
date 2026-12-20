@@ -224,6 +224,21 @@ test('client case: anonymous, featured and in development, right after Gartrol, 
   }
 });
 
+test('Prospectus: featured Teagar product in beta, private, listed among own products, counted in the hero stat', async () => {
+  for (const [file, co, stat] of [['index.html', 'teagar-company/index.html', '4 produtos próprios'], ['en/index.html', 'en/teagar-company/index.html', '4 in-house products']]) {
+    const html = await read(file);
+    const start = html.indexOf('id="work-prospectus"');
+    const card = html.slice(start, html.indexOf('<li class="card', start));
+    assert.ok(start > 0, `${file} has the Prospectus card`);
+    assert.ok(card.includes('/assets/img/icons/prospectus.svg') && card.includes('status-chip beta'));
+    assert.ok(!/<a /.test(card), `${file} Prospectus links nothing: the code is private`);
+    assert.ok(html.indexOf('id="work-teagarden"') < start && start < html.indexOf('id="work-egogero"'));
+    const text = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+    assert.ok(text.includes(stat.split(' ')[0]) && text.includes(stat.slice(2)), `${file} stat`);
+    assert.match(await read(co), /prospectus/i, `${co} lists Prospectus`);
+  }
+});
+
 test('private repositories get no GitHub link (Egogero shows private code)', async () => {
   for (const [file, label] of [['index.html', 'Código privado'], ['en/index.html', 'Private code']]) {
     const html = await read(file);
@@ -446,7 +461,7 @@ test('about: own voice title, concrete pull quote and a dated "now" block', asyn
   for (const html of [pt, en]) {
     const now = html.match(/<div class="now reveal">[\s\S]*?<\/div>/)[0];
     assert.match(now, /<time class="now-date" datetime="2026-12">/);
-    assert.equal((now.match(/<li>/g) || []).length, 6);
+    assert.equal((now.match(/<li>/g) || []).length, 7);
     assert.ok(!/Back-end, tempo real, IA aplicada|Back-end, real-time, applied AI/.test(html), 'generic focus line removed');
   }
 });

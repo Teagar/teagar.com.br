@@ -48,7 +48,7 @@
     "stats": [
       { "value": "100+", "label": "public repositories on GitHub" },
       { "value": "2,200+", "label": "contributions in the last 12 months" },
-      { "value": "3", "label": "in-house products: one live, one in beta" },
+      { "value": "4", "label": "in-house products: one live, two in beta" },
       { "value": "5", "label": "accepted contributions to open source with ~12k stars" }
     ]
   },
@@ -220,6 +220,18 @@
         "links": []
       },
       {
+        "slug": "prospectus",
+        "icon": "prospectus",
+        "name": "Prospectus",
+        "category": "Teagar product",
+        "year": "2026",
+        "status": "beta",
+        "featured": true,
+        "summary": "B2B prospecting over WhatsApp with the salesperson in control. The Today screen works like an inbox, with the queue, the conversation and the lead details side by side; every message is reviewed and sent with a click, or approved into a queue with limits and sending hours. It reads replies on its own, transcribes voice notes and spots bot menus. It finds leads on Google Maps across the whole country and in the federal company registry by activity (CNAE), with follow-up cadences and a closing script.",
+        "stack": ["Node.js", "SQLite", "JavaScript", "Playwright"],
+        "links": []
+      },
+      {
         "slug": "egogero",
         "icon": "egogero",
         "name": "Egogero Condominium",
@@ -345,6 +357,7 @@
       "datetime": "2026-12",
       "items": [
         "Building a platform for paying off protested debts for a credit recovery company, now in testing with the client.",
+        "Prospectus is in trial with its first clients: B2B prospecting over WhatsApp, one message at a time.",
         "2nd place at Hackathon+ SESI Saúde 2026 with SESILITA, which is still live.",
         "Gartrol is live, with its first users planning whole projects in it.",
         "Teagarden is in beta: a desktop environment for working with several coding agents at once.",
@@ -447,6 +460,7 @@
       "slugs": [
         "gartrol",
         "teagarden",
+        "prospectus",
         "egogero"
       ]
     },

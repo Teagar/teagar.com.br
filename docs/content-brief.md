@@ -81,3 +81,7 @@ Declaração do dono: 2º lugar no Hackathon+ SESI Saúde 2026 (15/11/2026), pro
 ## Pagamento de protestos (cliente, dezembro de 2026)
 
 Projeto para um cliente de recuperação de crédito, em homologação. Publicar sempre anônimo, como os casos de Resultados: sem o nome do cliente, da plataforma de protesto, da processadora de cartão, dos credores ou de órgãos públicos, e sem links (o código e os ambientes são privados). Há teste que falha se algum desses nomes aparecer no build. Só fatos conferidos no repositório: cartão no formulário da processadora, regras contra cobrança dupla, conciliação a cada minuto, baixa automática na plataforma de protesto, conversor de planilhas e proposta de API para negativação. Sem números de resultado até estar em produção; volume esperado não é resultado. Se o cliente autorizar o nome, trocar a categoria e o texto juntos nas duas línguas.
+
+## Prospectus (produto Teagar, beta)
+
+Ferramenta de prospecção B2B pelo WhatsApp (teagarcompany/prospectus, privado), em teste com os primeiros clientes desde dezembro de 2026. Descrever como "envio um a um, por clique, com o vendedor no controle", nunca como automação ou disparo de WhatsApp. Sem nomes de clientes ou de contas de teste e sem números de uso (leads, mensagens) até haver uso estável. Conta como produto próprio no número do topo (4: Gartrol no ar; Teagarden e Prospectus em beta; Egogero em desenvolvimento).

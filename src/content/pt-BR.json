@@ -48,7 +48,7 @@
     "stats": [
       { "value": "100+", "label": "repositórios públicos no GitHub" },
       { "value": "2.200+", "label": "contribuições nos últimos 12 meses" },
-      { "value": "3", "label": "produtos próprios: um no ar, um em beta" },
+      { "value": "4", "label": "produtos próprios: um no ar, dois em beta" },
       { "value": "5", "label": "contribuições aceitas em open source com ~12 mil estrelas" }
     ]
   },
@@ -220,6 +220,18 @@
         "links": []
       },
       {
+        "slug": "prospectus",
+        "icon": "prospectus",
+        "name": "Prospectus",
+        "category": "Produto Teagar",
+        "year": "2026",
+        "status": "beta",
+        "featured": true,
+        "summary": "Prospecção B2B pelo WhatsApp com o vendedor no controle. A tela Hoje funciona como uma caixa de entrada, com fila, conversa e dados do lead lado a lado; cada mensagem é revisada e enviada por clique, ou aprovada para uma fila com limites e horário. Lê as respostas sozinho, transcreve áudios e reconhece menu de robô. Busca leads no Google Maps no país inteiro e na base da Receita por atividade (CNAE), com cadência de follow-up e roteiro de fechamento.",
+        "stack": ["Node.js", "SQLite", "JavaScript", "Playwright"],
+        "links": []
+      },
+      {
         "slug": "egogero",
         "icon": "egogero",
         "name": "Egogero Condominium",
@@ -345,6 +357,7 @@
       "datetime": "2026-12",
       "items": [
         "Construindo uma plataforma de pagamento de dívidas em protesto para uma empresa de recuperação de crédito, hoje em homologação.",
+        "Prospectus em teste com os primeiros clientes: prospecção B2B pelo WhatsApp, com envio um a um.",
         "2º lugar no Hackathon+ SESI Saúde 2026 com o SESILITA, que segue no ar.",
         "Gartrol no ar, com os primeiros usuários planejando projetos inteiros nele.",
         "Teagarden em beta: um ambiente desktop para trabalhar com vários agentes de código ao mesmo tempo.",
@@ -447,6 +460,7 @@
       "slugs": [
         "gartrol",
         "teagarden",
+        "prospectus",
         "egogero"
       ]
     },
