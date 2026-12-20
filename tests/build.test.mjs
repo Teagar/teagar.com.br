@@ -211,6 +211,26 @@ test('SESILITA: featured hackathon project with award line, demo link, icon and 
   }
 });
 
+test('client case: anonymous, featured and in development, right after Gartrol, with icon', async () => {
+  for (const [file, name] of [['index.html', 'Pagamento de protestos'], ['en/index.html', 'Protested debt payments']]) {
+    const html = await read(file);
+    const card = html.match(/<li class="card glow-card mid reveal" id="work-payments">[\s\S]*?<\/li>/)?.[0];
+    assert.ok(card, `${file} has the payments featured card`);
+    assert.ok(card.includes(`<h3 class="name">${name}</h3>`));
+    assert.ok(card.includes('/assets/img/icons/payments.svg'));
+    assert.ok(card.includes('status-chip dev'), `${file} in-development status`);
+    assert.ok(!/<a /.test(card), `${file} links nothing: the code and the client are private`);
+    assert.ok(html.indexOf('id="work-gartrol"') < html.indexOf('id="work-payments"') && html.indexOf('id="work-payments"') < html.indexOf('id="work-sesilita"'));
+  }
+});
+
+test('no client, partner or processor names leak into the built pages', async () => {
+  for (const file of ['index.html', 'en/index.html']) {
+    const html = await read(file);
+    for (const w of [/solucionar/i, /\bproteste\b/i, /detran/i, /neoenergia/i, /coelba/i, /sicredi/i, /fiserv/i, /cdx/i, /bloomx/i]) assert.ok(!w.test(html), `${file} mentions ${w}`);
+  }
+});
+
 test('open-source contributions: merged PR links and icons are built in both languages', async () => {
   for (const [lang, file] of [['pt-BR', 'index.html'], ['en', 'en/index.html']]) {
     const c = JSON.parse(await readFile(join(root, `src/content/${lang}.json`), 'utf8')).work.contrib;
@@ -414,8 +434,8 @@ test('about: own voice title, concrete pull quote and a dated "now" block', asyn
   assert.equal(person(en).jobTitle, 'Software engineer, founder and teacher');
   for (const html of [pt, en]) {
     const now = html.match(/<div class="now reveal">[\s\S]*?<\/div>/)[0];
-    assert.match(now, /<time class="now-date" datetime="2026-11">/);
-    assert.equal((now.match(/<li>/g) || []).length, 5);
+    assert.match(now, /<time class="now-date" datetime="2026-12">/);
+    assert.equal((now.match(/<li>/g) || []).length, 6);
     assert.ok(!/Back-end, tempo real, IA aplicada|Back-end, real-time, applied AI/.test(html), 'generic focus line removed');
   }
 });

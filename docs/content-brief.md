@@ -77,3 +77,7 @@ Do not add figures, methods or client details that the owner has not provided.
 ## SESILITA (Hackathon+ SESI Saúde 2026)
 
 Declaração do dono: 2º lugar no Hackathon+ SESI Saúde 2026 (15/11/2026), projeto no ar em https://sesilita.teagar.com.br. Equipe de cinco (créditos no README do repositório); pelo histórico de commits, o dono fez o leitor de documentos (base: Teagar/SECILITA_PLANILHAS) e o deploy. Publicar sempre com "Dados fictícios" e sem números de clientes ou de pacientes. O campo `award` de um item de projeto vira a faixa laranja do card e entra no JSON-LD da Person como `award`.
+
+## Pagamento de protestos (cliente, dezembro de 2026)
+
+Projeto para um cliente de recuperação de crédito, em homologação. Publicar sempre anônimo, como os casos de Resultados: sem o nome do cliente, da plataforma de protesto, da processadora de cartão, dos credores ou de órgãos públicos, e sem links (o código e os ambientes são privados). Há teste que falha se algum desses nomes aparecer no build. Só fatos conferidos no repositório: cartão no formulário da processadora, regras contra cobrança dupla, conciliação a cada minuto, baixa automática na plataforma de protesto, conversor de planilhas e proposta de API para negativação. Sem números de resultado até estar em produção; volume esperado não é resultado. Se o cliente autorizar o nome, trocar a categoria e o texto juntos nas duas línguas.
