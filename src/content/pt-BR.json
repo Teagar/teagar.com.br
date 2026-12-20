@@ -180,6 +180,18 @@
         "links": []
       },
       {
+        "slug": "payments",
+        "icon": "payments",
+        "name": "Pagamento de protestos",
+        "category": "Cliente",
+        "year": "2026",
+        "status": "inProgress",
+        "featured": true,
+        "summary": "Plataforma para quitar dívidas em protesto, feita para uma empresa de recuperação de crédito. O devedor paga com cartão por um link com as cores do credor, sem que o número do cartão passe pelo nosso servidor. Cada resposta da processadora tem uma regra para nunca cobrar duas vezes, a conciliação roda a cada minuto e o pagamento é baixado sozinho na plataforma de protesto. Inclui o conversor das planilhas dos credores e a proposta de API para a negativação.",
+        "stack": ["NestJS", "TypeScript", "PostgreSQL", "Docker"],
+        "links": []
+      },
+      {
         "slug": "sesilita",
         "icon": "sesilita",
         "name": "SESILITA",
@@ -329,9 +341,10 @@
     "photoTag": "Thiago Cerqueira, o Teagar",
     "now": {
       "title": "Agora",
-      "updated": "atualizado em novembro de 2026",
-      "datetime": "2026-11",
+      "updated": "atualizado em dezembro de 2026",
+      "datetime": "2026-12",
       "items": [
+        "Construindo uma plataforma de pagamento de dívidas em protesto para uma empresa de recuperação de crédito, hoje em homologação.",
         "2º lugar no Hackathon+ SESI Saúde 2026 com o SESILITA, que segue no ar.",
         "Gartrol no ar, com os primeiros usuários planejando projetos inteiros nele.",
         "Teagarden em beta: um ambiente desktop para trabalhar com vários agentes de código ao mesmo tempo.",
